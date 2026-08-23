@@ -33,12 +33,24 @@ Kinvergence was extracted from a working example rather than designed in the abs
 
 SFV is the first instance. It is not the only possible one.
 
+## Start here
+
+**[What Kinvergence is](https://github.com/kinvergence/kinvergence-core/blob/main/docs/kinvergence.md)** — plain language, one sitting, no mathematics.
+
+Or skip the reading and **[start a group](https://github.com/kinvergence/kinvergence-core/blob/main/docs/adoption/getting-started.md)**. The framework's own advice is that you cannot be handed this — you can only start doing it.
+
 ## Repositories
 
 | Repository | Purpose |
 |------------|---------|
-| `kinvergence-core` | The framework itself — model, practices, adoption guide, brand |
-| `kinvergence.github.io` | Public website |
+| [`kinvergence-core`](https://github.com/kinvergence/kinvergence-core) | The framework itself — model, practices, adoption guide, brand |
+| [`kinvergence.github.io`](https://github.com/kinvergence/kinvergence.github.io) | Public website *(not yet built)* |
+
+## Status
+
+Early, and honest about it. The framework was named in August 2026 and has **one instance** — everything here is generalized from a single family's five years of practice. A second instance would be the most useful thing that could happen to it.
+
+A license has not yet been chosen: Kinvergence is a joint creation of SFV's members, so that decision is theirs collectively. The practices themselves are methods, and nothing stops a family from running them today.
 
 ---
 
